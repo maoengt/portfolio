@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.vercel
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+npm-debug.log*
+/Thuto Maoeng Resume.pdf
+/IMG_1712.jpeg
+/IMG_1718.jpeg
+/IMG_2906.jpeg
+/8d1ed2d0-148e-41dc-9a76-c691a09d6d53.JPG
+/Cover Photo.JPG
