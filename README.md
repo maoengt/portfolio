@@ -1,6 +1,6 @@
 # Thuto Maoeng — AI Engineer Portfolio
 
-A responsive Next.js portfolio presenting Thuto Maoeng's experience, education, skills, selected repositories, photographs, certificates, and CV.
+A modern, responsive Next.js portfolio showcasing Thuto Maoeng's AI engineering experience, software development projects, technical skills, professional background, education, selected repositories, photographs, certificates, and CV.
 
 ## Stack
 
