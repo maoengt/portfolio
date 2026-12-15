@@ -13,3 +13,6 @@ npm-debug.log*
 /IMG_2906.jpeg
 /8d1ed2d0-148e-41dc-9a76-c691a09d6d53.JPG
 /Cover Photo.JPG
+
+.vercel
+.env*
