@@ -6,7 +6,7 @@ A modern, responsive Next.js portfolio showcasing Thuto Maoeng's AI engineering 
 
 - Next.js App Router, React, TypeScript
 - Tailwind CSS 4
-- Framer Motion and Lucide React
+- Framer Motion, GSAP ScrollTrigger, and Lucide React
 - Static CV and photo assets served from `public/`
 - Vercel-native hosting (no custom server required)
 
@@ -36,7 +36,7 @@ Optional environment variable:
 
 | Variable | Purpose | Secret? |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical production origin used by metadata and `sitemap.xml`, e.g. `https://portfolio.example.com`. If omitted, Vercel's `VERCEL_URL` is used. | No |
+| `NEXT_PUBLIC_SITE_URL` | Optional canonical site origin used by metadata and `sitemap.xml`. If omitted, preview builds use Vercel's deployment URL, local development uses `http://localhost:3000`, and production uses `https://thuto-maoeng.vercel.app`. | No |
 
 No API keys or service credentials are needed. The contact form opens a prefilled email in the visitor's email app; there is no message API or server-side form storage. The CV is a public static PDF at `/documents/Thuto-Maoeng-CV.pdf`. No admin upload or Supabase integration is configured.
 

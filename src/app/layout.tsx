@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   applicationName: "Thuto Maoeng Portfolio",
   title: "Thuto Maoeng | AI Engineer & IT Professional",
-  description: "The portfolio of Thuto Maoeng: AI engineering, software development, and IT.",
+  description: "Thuto Maoeng is an AI Engineer and IT professional working across RAG applications, Python APIs, software development, and system integration.",
   metadataBase: siteUrl,
   alternates: { canonical: "/" },
   openGraph: { siteName: "Thuto Maoeng", title: "Thuto Maoeng | AI Engineer", description: "Building thoughtful AI applications and dependable software.", type: "website", url: "/", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Thuto Maoeng — AI Engineer and IT Professional" }] },
@@ -20,6 +20,7 @@ const structuredData = {
   jobTitle: "AI Engineer",
   description: "IT graduate working across AI engineering, software development, and IT.",
   email: "mailto:maoengthuto@gmail.com",
+  telephone: "+27621038075",
   url: siteUrl.toString(),
   alumniOf: { "@type": "CollegeOrUniversity", name: "Central University of Technology" },
   sameAs: ["https://www.linkedin.com/in/thuto-maoeng-10354531a", "https://github.com/maoengt"],
